@@ -11,7 +11,7 @@ namespace APIVerve.API.MetadataExtractor
     public class MetadataExtractorQueryOptions
     {
         /// <summary>
-        /// The URL of the web page to extract metadata from
+        /// The URL of the web page to extract metadata from; without a scheme, https:// is assumed
         /// </summary>
         [JsonProperty("url")]
         public string Url { get; set; }
