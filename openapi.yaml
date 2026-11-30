@@ -317,7 +317,9 @@ paths:
               properties:
                 url:
                   type: string
-                  description: The URL of the web page to extract metadata from
+                  description: >-
+                    The URL of the web page to extract metadata from; without a
+                    scheme, https:// is assumed
               required:
                 - url
 components:
