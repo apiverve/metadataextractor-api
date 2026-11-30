@@ -73,50 +73,50 @@ class MetadataextractorData {
   String? availability;
   String? robots;
   List<dynamic>? jsonld;
-  String? og:url;
-  String? og:locale;
-  String? og:locale:alternate;
-  String? og:title;
-  String? og:type;
-  String? og:description;
-  String? og:determiner;
-  String? og:siteName;
-  String? og:image;
-  String? og:image:secureUrl;
-  String? og:image:type;
-  String? og:image:width;
-  String? og:image:height;
-  String? twitter:title;
-  String? twitter:description;
-  String? twitter:image;
-  String? twitter:image:alt;
-  String? twitter:card;
-  String? twitter:site;
-  String? twitter:site:id;
-  String? twitter:url;
-  String? twitter:accountId;
-  String? twitter:creator;
-  String? twitter:creator:id;
-  String? twitter:player;
-  String? twitter:player:width;
-  String? twitter:player:height;
-  String? twitter:player:stream;
-  String? twitter:app:name:iphone;
-  String? twitter:app:id:iphone;
-  String? twitter:app:url:iphone;
-  String? twitter:app:name:ipad;
-  String? twitter:app:id:ipad;
-  String? twitter:app:url:ipad;
-  String? twitter:app:name:googleplay;
-  String? twitter:app:id:googleplay;
-  String? twitter:app:url:googleplay;
+  String? ogUrl;
+  String? ogLocale;
+  String? ogLocaleAlternate;
+  String? ogTitle;
+  String? ogType;
+  String? ogDescription;
+  String? ogDeterminer;
+  String? ogSiteName;
+  String? ogImage;
+  String? ogImageSecureUrl;
+  String? ogImageType;
+  String? ogImageWidth;
+  String? ogImageHeight;
+  String? twitterTitle;
+  String? twitterDescription;
+  String? twitterImage;
+  String? twitterImageAlt;
+  String? twitterCard;
+  String? twitterSite;
+  String? twitterSiteId;
+  String? twitterUrl;
+  String? twitterAccountId;
+  String? twitterCreator;
+  String? twitterCreatorId;
+  String? twitterPlayer;
+  String? twitterPlayerWidth;
+  String? twitterPlayerHeight;
+  String? twitterPlayerStream;
+  String? twitterAppNameIphone;
+  String? twitterAppIdIphone;
+  String? twitterAppUrlIphone;
+  String? twitterAppNameIpad;
+  String? twitterAppIdIpad;
+  String? twitterAppUrlIpad;
+  String? twitterAppNameGoogleplay;
+  String? twitterAppIdGoogleplay;
+  String? twitterAppUrlGoogleplay;
   List<MetadataextractorDataHeadingsItem>? headings;
   List<MetadataextractorDataImgtagsItem>? imgTags;
   String? responseBody;
   String? viewport;
-  String? theme-color;
-  String? application-name;
-  String? og:image:alt;
+  String? themeColor;
+  String? applicationName;
+  String? ogImageAlt;
 
   MetadataextractorData({
     this.requestUrl,
@@ -136,50 +136,50 @@ class MetadataextractorData {
     this.availability,
     this.robots,
     this.jsonld,
-    this.og:url,
-    this.og:locale,
-    this.og:locale:alternate,
-    this.og:title,
-    this.og:type,
-    this.og:description,
-    this.og:determiner,
-    this.og:siteName,
-    this.og:image,
-    this.og:image:secureUrl,
-    this.og:image:type,
-    this.og:image:width,
-    this.og:image:height,
-    this.twitter:title,
-    this.twitter:description,
-    this.twitter:image,
-    this.twitter:image:alt,
-    this.twitter:card,
-    this.twitter:site,
-    this.twitter:site:id,
-    this.twitter:url,
-    this.twitter:accountId,
-    this.twitter:creator,
-    this.twitter:creator:id,
-    this.twitter:player,
-    this.twitter:player:width,
-    this.twitter:player:height,
-    this.twitter:player:stream,
-    this.twitter:app:name:iphone,
-    this.twitter:app:id:iphone,
-    this.twitter:app:url:iphone,
-    this.twitter:app:name:ipad,
-    this.twitter:app:id:ipad,
-    this.twitter:app:url:ipad,
-    this.twitter:app:name:googleplay,
-    this.twitter:app:id:googleplay,
-    this.twitter:app:url:googleplay,
+    this.ogUrl,
+    this.ogLocale,
+    this.ogLocaleAlternate,
+    this.ogTitle,
+    this.ogType,
+    this.ogDescription,
+    this.ogDeterminer,
+    this.ogSiteName,
+    this.ogImage,
+    this.ogImageSecureUrl,
+    this.ogImageType,
+    this.ogImageWidth,
+    this.ogImageHeight,
+    this.twitterTitle,
+    this.twitterDescription,
+    this.twitterImage,
+    this.twitterImageAlt,
+    this.twitterCard,
+    this.twitterSite,
+    this.twitterSiteId,
+    this.twitterUrl,
+    this.twitterAccountId,
+    this.twitterCreator,
+    this.twitterCreatorId,
+    this.twitterPlayer,
+    this.twitterPlayerWidth,
+    this.twitterPlayerHeight,
+    this.twitterPlayerStream,
+    this.twitterAppNameIphone,
+    this.twitterAppIdIphone,
+    this.twitterAppUrlIphone,
+    this.twitterAppNameIpad,
+    this.twitterAppIdIpad,
+    this.twitterAppUrlIpad,
+    this.twitterAppNameGoogleplay,
+    this.twitterAppIdGoogleplay,
+    this.twitterAppUrlGoogleplay,
     this.headings,
     this.imgTags,
     this.responseBody,
     this.viewport,
-    this.theme-color,
-    this.application-name,
-    this.og:image:alt,
+    this.themeColor,
+    this.applicationName,
+    this.ogImageAlt,
   });
 
   factory MetadataextractorData.fromJson(Map<String, dynamic> json) => MetadataextractorData(
@@ -200,50 +200,50 @@ class MetadataextractorData {
       availability: json['availability'],
       robots: json['robots'],
       jsonld: (json['jsonld'] as List?)?.cast<dynamic>(),
-      og:url: json['og:url'],
-      og:locale: json['og:locale'],
-      og:locale:alternate: json['og:locale:alternate'],
-      og:title: json['og:title'],
-      og:type: json['og:type'],
-      og:description: json['og:description'],
-      og:determiner: json['og:determiner'],
-      og:siteName: json['og:site_name'],
-      og:image: json['og:image'],
-      og:image:secureUrl: json['og:image:secure_url'],
-      og:image:type: json['og:image:type'],
-      og:image:width: json['og:image:width'],
-      og:image:height: json['og:image:height'],
-      twitter:title: json['twitter:title'],
-      twitter:description: json['twitter:description'],
-      twitter:image: json['twitter:image'],
-      twitter:image:alt: json['twitter:image:alt'],
-      twitter:card: json['twitter:card'],
-      twitter:site: json['twitter:site'],
-      twitter:site:id: json['twitter:site:id'],
-      twitter:url: json['twitter:url'],
-      twitter:accountId: json['twitter:account_id'],
-      twitter:creator: json['twitter:creator'],
-      twitter:creator:id: json['twitter:creator:id'],
-      twitter:player: json['twitter:player'],
-      twitter:player:width: json['twitter:player:width'],
-      twitter:player:height: json['twitter:player:height'],
-      twitter:player:stream: json['twitter:player:stream'],
-      twitter:app:name:iphone: json['twitter:app:name:iphone'],
-      twitter:app:id:iphone: json['twitter:app:id:iphone'],
-      twitter:app:url:iphone: json['twitter:app:url:iphone'],
-      twitter:app:name:ipad: json['twitter:app:name:ipad'],
-      twitter:app:id:ipad: json['twitter:app:id:ipad'],
-      twitter:app:url:ipad: json['twitter:app:url:ipad'],
-      twitter:app:name:googleplay: json['twitter:app:name:googleplay'],
-      twitter:app:id:googleplay: json['twitter:app:id:googleplay'],
-      twitter:app:url:googleplay: json['twitter:app:url:googleplay'],
+      ogUrl: json['og:url'],
+      ogLocale: json['og:locale'],
+      ogLocaleAlternate: json['og:locale:alternate'],
+      ogTitle: json['og:title'],
+      ogType: json['og:type'],
+      ogDescription: json['og:description'],
+      ogDeterminer: json['og:determiner'],
+      ogSiteName: json['og:site_name'],
+      ogImage: json['og:image'],
+      ogImageSecureUrl: json['og:image:secure_url'],
+      ogImageType: json['og:image:type'],
+      ogImageWidth: json['og:image:width'],
+      ogImageHeight: json['og:image:height'],
+      twitterTitle: json['twitter:title'],
+      twitterDescription: json['twitter:description'],
+      twitterImage: json['twitter:image'],
+      twitterImageAlt: json['twitter:image:alt'],
+      twitterCard: json['twitter:card'],
+      twitterSite: json['twitter:site'],
+      twitterSiteId: json['twitter:site:id'],
+      twitterUrl: json['twitter:url'],
+      twitterAccountId: json['twitter:account_id'],
+      twitterCreator: json['twitter:creator'],
+      twitterCreatorId: json['twitter:creator:id'],
+      twitterPlayer: json['twitter:player'],
+      twitterPlayerWidth: json['twitter:player:width'],
+      twitterPlayerHeight: json['twitter:player:height'],
+      twitterPlayerStream: json['twitter:player:stream'],
+      twitterAppNameIphone: json['twitter:app:name:iphone'],
+      twitterAppIdIphone: json['twitter:app:id:iphone'],
+      twitterAppUrlIphone: json['twitter:app:url:iphone'],
+      twitterAppNameIpad: json['twitter:app:name:ipad'],
+      twitterAppIdIpad: json['twitter:app:id:ipad'],
+      twitterAppUrlIpad: json['twitter:app:url:ipad'],
+      twitterAppNameGoogleplay: json['twitter:app:name:googleplay'],
+      twitterAppIdGoogleplay: json['twitter:app:id:googleplay'],
+      twitterAppUrlGoogleplay: json['twitter:app:url:googleplay'],
       headings: (json['headings'] as List?)?.map((e) => MetadataextractorDataHeadingsItem.fromJson(e)).toList(),
       imgTags: (json['imgTags'] as List?)?.map((e) => MetadataextractorDataImgtagsItem.fromJson(e)).toList(),
       responseBody: json['responseBody'],
       viewport: json['viewport'],
-      theme-color: json['theme-color'],
-      application-name: json['application-name'],
-      og:image:alt: json['og:image:alt'],
+      themeColor: json['theme-color'],
+      applicationName: json['application-name'],
+      ogImageAlt: json['og:image:alt'],
     );
 }
 

@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/metadataextractor?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [url] (required) - The URL of the web page to extract metadata from [format: url]
+/// * [url] (required) - The URL of the web page to extract metadata from; without a scheme, https:// is assumed [format: url]
 class MetadataextractorClient {
   final String apiKey;
   final String baseUrl;
